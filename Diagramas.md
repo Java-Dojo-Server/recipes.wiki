@@ -1,4 +1,6 @@
-Diagramas do projeto.
+# Diagramas
+
+- documentação dos diagramas do projeto
 
 ### Diagrama de classes
 
